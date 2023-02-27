@@ -17,6 +17,10 @@
 - https://www.clamav.net/downloads
 - https://docs.remnux.org/discover-the-tools/dynamically+reverse-engineer+code/scripts
 
+## Config
+
+- Use local Sysmon config file (and possible other files)
+
 ## Not working in Sandbox
 
 Should look at this more later.
