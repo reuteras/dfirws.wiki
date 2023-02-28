@@ -1,3 +1,7 @@
+## Config
+
+- Use local Sysmon config file (and possible other files)
+
 ## Python
 
 - https://github.com/mkorman90/regipy
@@ -6,6 +10,11 @@
 - https://github.com/blackploit/hash-identifier
 - https://github.com/bontchev/pcodedmp
 - https://github.com/Big5-sec/pcode2code
+
+## Security
+
+- Run https://github.com/DataDog/guarddog on pip packages.
+- Check binaries against Virustotal?
 
 ## Tools
 
@@ -17,13 +26,9 @@
 - https://www.clamav.net/downloads
 - https://docs.remnux.org/discover-the-tools/dynamically+reverse-engineer+code/scripts
 
-## Config
-
-- Use local Sysmon config file (and possible other files)
-
 ## Not working in Sandbox
 
-Should look at this more later.
+Should look at the following packages again later.
 
 - http://www.dependencywalker.com/
 - binwalk
