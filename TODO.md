@@ -23,6 +23,7 @@
 - https://github.com/kacos2000/Jumplist-Browser
 - https://github.com/Bioruebe/UniExtract2/releases
 - https://github.com/horsicq/Detect-It-Easy
+- https://github.com/wader/fq
 - https://www.clamav.net/downloads
 - https://docs.remnux.org/discover-the-tools/dynamically+reverse-engineer+code/scripts
 
