@@ -24,6 +24,7 @@
 - https://github.com/Bioruebe/UniExtract2/releases
 - https://github.com/horsicq/Detect-It-Easy
 - https://github.com/wader/fq
+- https://www.nirsoft.net/utils/full_event_log_view.html
 - https://www.clamav.net/downloads
 - https://docs.remnux.org/discover-the-tools/dynamically+reverse-engineer+code/scripts
 
