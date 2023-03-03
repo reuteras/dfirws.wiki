@@ -4,12 +4,7 @@
 
 ## Python
 
-- https://github.com/mkorman90/regipy
-- https://github.com/pan-unit42/dotnetfile
-- https://github.com/vstinner/hachoir
-- https://github.com/blackploit/hash-identifier
-- https://github.com/bontchev/pcodedmp
-- https://github.com/Big5-sec/pcode2code
+Nothing at the moment :)
 
 ## Security
 
