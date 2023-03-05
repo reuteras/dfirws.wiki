@@ -1,6 +1,6 @@
 ## Config
 
-- Use local Sysmon config file (and possible other files)
+Nothing at the moment :)
 
 ## Python
 
@@ -13,6 +13,7 @@ Nothing at the moment :)
 
 ## Tools
 
+- https://github.com/c3rb3ru5d3d53c/binlex
 - https://github.com/last-byte/PersistenceSniper
 - https://github.com/Yamato-Security/hayabusa
 - https://github.com/Bioruebe/UniExtract2/releases
