@@ -1,10 +1,4 @@
-## Config
-
-Nothing at the moment :)
-
-## Python
-
-Nothing at the moment :)
+New additions should be added via [issues](https://github.com/reuteras/dfirws/issues) on GitHub for better control and traceability.
 
 ## Security
 
@@ -13,12 +7,7 @@ Nothing at the moment :)
 
 ## Tools
 
-- https://github.com/c3rb3ru5d3d53c/binlex
-- https://github.com/last-byte/PersistenceSniper
-- https://github.com/Yamato-Security/hayabusa
-- https://github.com/Bioruebe/UniExtract2/releases
 - https://www.clamav.net/downloads
-- https://docs.remnux.org/discover-the-tools/dynamically+reverse-engineer+code/scripts
 
 ## Not working in Sandbox
 
