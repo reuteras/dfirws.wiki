@@ -9,6 +9,8 @@ New additions should be added via [issues](https://github.com/reuteras/dfirws/is
 
 - https://www.clamav.net/downloads
 
+Look at [Run-in-Sandbox](https://github.com/damienvanrobaeys/Run-in-Sandbox) by [damienvanrobaeys](https://github.com/damienvanrobaeys) to make it even easier to use the sandbox.
+
 ## Not working in Sandbox
 
 Should look at the following packages again later.
