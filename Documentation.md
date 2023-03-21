@@ -1,6 +1,6 @@
 Below are sections similar to the [REMnux docs][rem].
 
-- Examine [Javascript](Javascript)
+- Examine [JavaScript](JavaScript)
 
 ### Examine static properties of files
 
