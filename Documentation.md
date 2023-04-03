@@ -1,6 +1,7 @@
 Below are sections similar to the [REMnux docs][rem].
 
-- Examine [JavaScript](JavaScript)
+- Investigate [JavaScript](JavaScript)
+- Investigate [PowerShell](PowerShell)
 
 ### Examine static properties of files
 
