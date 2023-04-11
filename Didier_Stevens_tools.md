@@ -1,5 +1,5 @@
 Below is a collection of links to ISC Storm Center that uses the tools in Didier Stevens suite. All the examples can be run in dfirws.
 
 - [String Obfuscation: Character Pair Reversal](https://isc.sans.edu/forums/diary/String+Obfuscation+Character+Pair+Reversal/29654/) - `zipdump.py`, `strings.py`, `re-search.py` and `python-per-line.py`.
-- [Extra: "String Obfuscation: Character Pair Reversal"](https://isc.sans.edu/forums/diary/Extra+String+Obfuscation+Character+Pair+Reversal/29656/) - `strings.py`, `python-per-line.py` (Reverse and ReverseFind) and `numbers-to-strings.py`.
+- [Extra: "String Obfuscation: Character Pair Reversal"](https://isc.sans.edu/forums/diary/Extra+String+Obfuscation+Character+Pair+Reversal/29656/) - `strings.py`, `python-per-line.py` (_Reverse_ and _ReverseFind_) and `numbers-to-strings.py`.
 - [Extracting Multiple Streams From OLE Files](https://isc.sans.edu/forums/diary/Extracting+Multiple+Streams+From+OLE+Files/29688/) - `oledump.py`, `file-magic.py` and `myjson-filter.py`. Uses _--jsoninput_ and _--jsonoutput_.
