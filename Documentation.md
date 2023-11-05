@@ -3,6 +3,7 @@ Below are sections similar to the [REMnux docs][rem].
 - Investigate [JavaScript](JavaScript)
 - Investigate [PowerShell](PowerShell)
 - Using [Didier Stevens tools](Didier_Stevens_tools)
+- Original list of [tools](tools)
 
 ### Examine static properties of files
 
