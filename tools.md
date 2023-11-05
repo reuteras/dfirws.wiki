@@ -86,8 +86,6 @@ Downloaded git repositories:
 - [https://github.com/wagga40/Zircolite.git](https://github.com/wagga40/Zircolite.git)
 - [https://github.com/Yamato-Security/hayabusa-rules.git](https://github.com/Yamato-Security/hayabusa-rules.git)
 
-More information about tools are available in the GitHub [wiki][wid].
-
   [amc]: https://docs.aws.amazon.com/corretto/
   [bcv]: https://github.com/Konloch/bytecode-viewer
   [bhu]: https://github.com/3lp4tr0n/BeaconHunter
