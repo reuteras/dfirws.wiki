@@ -1,0 +1,18 @@
+Downloaded git repositories available under _C:\git_
+
+- [https://github.com/cyberark/White-Phoenix.git](https://github.com/cyberark/White-Phoenix.git)
+- [https://github.com/gehaxelt/Python-dsstore.git](https://github.com/gehaxelt/Python-dsstore.git)
+- [https://github.com/joeavanzato/Trawler.git](https://github.com/joeavanzato/Trawler.git)
+- [https://github.com/keydet89/Events-Ripper.git](https://github.com/keydet89/Events-Ripper.git)
+- [https://github.com/keydet89/RegRipper3.0](https://github.com/keydet89/RegRipper3.0)
+- [https://github.com/last-byte/PersistenceSniper.git](https://github.com/last-byte/PersistenceSniper.git)
+- [https://github.com/Malandrone/PowerDecode.git](https://github.com/Malandrone/PowerDecode.git)
+- [https://github.com/MarkBaggett/ese-analyst.git](https://github.com/MarkBaggett/ese-analyst.git)
+- [https://github.com/Neo23x0/evt2sigma.git](https://github.com/Neo23x0/evt2sigma.git)
+- [https://github.com/netspooky/scare.git](https://github.com/netspooky/scare.git)
+- [https://github.com/pan-unit42/dotnetfile.git](https://github.com/pan-unit42/dotnetfile.git)
+- [https://github.com/reuteras/dfirws.wiki.git](https://github.com/reuteras/dfirws.wiki.git)
+- [https://github.com/SigmaHQ/sigma.git](https://github.com/SigmaHQ/sigma.git)
+- [https://github.com/volexity/threat-intel.git](https://github.com/volexity/threat-intel.git)
+- [https://github.com/wagga40/Zircolite.git](https://github.com/wagga40/Zircolite.git)
+- [https://github.com/Yamato-Security/hayabusa-rules.git](https://github.com/Yamato-Security/hayabusa-rules.git)
