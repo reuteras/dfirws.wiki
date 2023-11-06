@@ -4,6 +4,7 @@ Below are sections similar to the [REMnux docs][rem].
 - Investigate [PowerShell](PowerShell)
 - Using [Didier Stevens tools](Didier_Stevens_tools)
 - Original list of [tools](tools)
+- Available Git [repositories](repositories).
 
 ### Examine static properties of files
 
