@@ -12,7 +12,7 @@ Below are sections similar to the [REMnux docs][rem] documentation with examples
 - Investigate [PDF](pdf)
 - Investigate [PowerShell](PowerShell)
 - Examples using [Didier Stevens tools](Didier_Stevens_tools)
-- [General tools](General tools)
+- [General tools](General_tools)
 
 Available tools and git repositories.
 
