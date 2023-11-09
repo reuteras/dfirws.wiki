@@ -1,5 +1,7 @@
 Welcome to the dfirws wiki!
 
+I'll start moving examples to Jupyter Notebooks to automate investigations as much as possible.
+
 Below are sections similar to the [REMnux docs][rem].
 
 - Investigate [JavaScript](JavaScript)
