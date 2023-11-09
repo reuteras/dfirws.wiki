@@ -18,10 +18,9 @@ Available tools and git repositories.
 
 - Original list of [tools](tools)
 - Available Git [repositories](repositories).
-- [Examples](Examples)
 - [TODO](TODO)
 
-The project started with the code in [Windows Sandbox Configuration][wsc] and an interest in trying out the technology that Microsoft had created.
+This project started with the code in [Windows Sandbox Configuration][wsc] and needing to be able to run tools in an environment where it isn't possible to install tools on the client directly but possibly to run a Windows sandbox.
 
   [rem]: https://docs.remnux.org/discover-the-tools/examine+static+properties/general
   [wsc]: https://github.com/firefart/sandbox
