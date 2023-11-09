@@ -1,27 +1,18 @@
 Welcome to the dfirws wiki!
 
-I'll start moving examples to Jupyter Notebooks to automate investigations as much as possible.
+I'll start moving examples that can be run with Jupyter Notebooks under [setup/jupyter](https://github.com/reuteras/dfirws/tree/main/setup/jupyter) to be able to automate investigations as much as possible. At the moment there are notebooks for
 
-Below are sections similar to the [REMnux docs][rem].
+- [Javascript](https://github.com/reuteras/dfirws/blob/main/setup/jupyter/javascript.ipynb)
+- [PDF](https://github.com/reuteras/dfirws/blob/main/setup/jupyter/pdf.ipynb)
+
+Below are sections similar to the [REMnux docs][rem] documentation with examples on how to use the tools included in dfirws.
 
 - Investigate [JavaScript](JavaScript)
+- Investigate [Office files](office)
+- Investigate [PDF](pdf)
 - Investigate [PowerShell](PowerShell)
-- Using [Didier Stevens tools](Didier_Stevens_tools)
-
-### Examine static properties of files
-
-#### General
-
-- ExifTool
-- file-magic.py
-- floss.exe
-- nth.exe (Name-That-Hash)
-- research.py
-- ssdeep.py
-- strings.py
-- TrID
-- Yara and the repo signature-base (collected in *C:\Tools\signature.yar*)
-- zipdump.py
+- Examples using [Didier Stevens tools](Didier_Stevens_tools)
+- [General tools](General_tools)
 
 Available tools and git repositories.
 
