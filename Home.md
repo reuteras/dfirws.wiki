@@ -1,4 +1,4 @@
-Welcome to the dfirws wiki!
+# Welcome to the dfirws wiki!
 
 I'll start moving examples that can be run with Jupyter Notebooks under [setup/jupyter](https://github.com/reuteras/dfirws/tree/main/setup/jupyter) to be able to automate investigations as much as possible. At the moment there are notebooks for
 
