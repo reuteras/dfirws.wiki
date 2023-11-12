@@ -16,7 +16,6 @@ Below are sections similar to the [REMnux docs][rem] documentation with examples
 
 Available tools and git repositories.
 
-- Original list of [tools](tools)
 - Available Git [repositories](repositories).
 - [TODO](TODO)
 
