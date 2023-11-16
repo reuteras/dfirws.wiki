@@ -1,0 +1,1 @@
+- **PatchaPalooza** (*C:\git\PatchaPalooza*) is patched so that **termcolor** works on Windows (done in [resources/download/git.ps1](https://github.com/reuteras/dfirws/blob/main/resources/download/git.ps1))
