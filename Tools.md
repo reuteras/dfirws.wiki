@@ -1,1 +1,1 @@
-- Tools downloaded that have to be enabled [manually].
+- Tools downloaded that have to be enabled [[manually]].
