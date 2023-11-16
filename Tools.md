@@ -1,2 +1,3 @@
 - [[Tools that need to be manually enabled]]
 - A list of [[modified tools]]
+- [[Python virtual environments]]
