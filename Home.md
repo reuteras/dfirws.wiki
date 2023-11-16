@@ -14,13 +14,6 @@ Below are sections similar to the [REMnux docs][rem] documentation with examples
 - Examples using [Didier Stevens tools](Didier_Stevens_tools)
 - [General tools](General_tools)
 
-Available tools and git repositories.
-
-- A list of Git repositories are downloaded to *C:\git\* and you can find the current list [here](https://github.com/reuteras/dfirws/blob/main/resources/download/git.ps1).
-- [Tools](Tools)
-- [TODO](TODO)
-
-This project started with the code in [Windows Sandbox Configuration][wsc] and needing to be able to run tools in an environment where it isn't possible to install tools on the client directly but possibly to run a Windows sandbox.
+Read more about available [[tools]] here. There is a [[TODO]] page but new requests for additions and changes should be added as issues for this project.
 
   [rem]: https://docs.remnux.org/discover-the-tools/examine+static+properties/general
-  [wsc]: https://github.com/firefart/sandbox
