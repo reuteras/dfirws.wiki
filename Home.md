@@ -16,7 +16,8 @@ Below are sections similar to the [REMnux docs][rem] documentation with examples
 
 Available tools and git repositories.
 
-- Available Git [repositories](repositories).
+- A list of Git repositories are downloaded to *C:\git\* and you can find the current list [here](https://github.com/reuteras/dfirws/blob/main/resources/download/git.ps1).
+- [Tools](Tools)
 - [TODO](TODO)
 
 This project started with the code in [Windows Sandbox Configuration][wsc] and needing to be able to run tools in an environment where it isn't possible to install tools on the client directly but possibly to run a Windows sandbox.
