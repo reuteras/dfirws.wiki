@@ -1,2 +1,2 @@
-- Tools downloaded that have to be enabled [[manually]]
+- [[Tools that need to be manually enabled]]
 - A list of [[modified tools]]
