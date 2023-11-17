@@ -1,4 +1,4 @@
 - [[Tools that need to be manually enabled]]
 - A list of [[modified tools]]
 - [[Python virtual environments]]
-- A list of locally available Git repositories that are downloaded to _C:\git\_ can be found [here](https://github.com/reuteras/dfirws/blob/main/resources/download/git.ps1).
+- A list of locally available Git repositories that are downloaded to C:\git\ can be found [here](https://github.com/reuteras/dfirws/blob/main/resources/download/git.ps1).
