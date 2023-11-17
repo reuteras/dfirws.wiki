@@ -3,6 +3,7 @@ Available environments:
 - *C:\venv\default*
 - *C:\venv\dfir-unfurl*
 - *C:\venv\evt2sigma*
+- *C:\venv\maldump*
 - *C:\venv\pe2pic*
 - *C:\venv\pySigma*
 - *C:\venv\scare*
