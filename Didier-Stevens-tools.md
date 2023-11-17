@@ -1,4 +1,5 @@
 Didier Stevens tools are available under *C:\Tools\DidierStevens*.
+
 Below is a collection of links to ISC Storm Center that uses the tools in Didier Stevens suite. All the examples can be run in dfirws. I have also added PDF:s for offline use.
 
 - [String Obfuscation: Character Pair Reversal](https://isc.sans.edu/forums/diary/String+Obfuscation+Character+Pair+Reversal/29654/) [(pdf)](https://github.com/reuteras/dfirws/files/13321103/String.Obfuscation_.Character.Pair.Reversal.-.SANS.Internet.Storm.Center.pdf)
