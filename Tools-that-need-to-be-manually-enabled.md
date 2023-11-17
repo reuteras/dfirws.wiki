@@ -1,5 +1,6 @@
 The following tools have to be manually enabled in *setup\config.txt*:
 
+- **apimonitor** - set *$WSDFIR_APIMONITOR="Yes"*
 - **cmder** - set *$WSDFIR_CMDER="Yes"*
 - **OpenJDK 11 for neo4j** - set *$WSDFIR_JAVA_JDK11="Yes"*
 - **LibreOffice** - set *$WSDFIR_LIBREOFFICE="Yes"*
