@@ -14,6 +14,6 @@ Below are sections similar to the [REMnux docs][rem] documentation with examples
 - Examples using [Didier Stevens tools](Didier_Stevens_tools)
 - [General tools](General_tools)
 
-Read more about available [[tools]] here. There is a [[TODO]] page but new requests for additions and changes should be added as issues for this project.
+Read more about available [[tools]] here. If you miss a tool, find a problem och like to change a default configuration please submit an [issue](https://github.com/reuteras/dfirws/issues) on GitHub for better control and traceability.
 
   [rem]: https://docs.remnux.org/discover-the-tools/examine+static+properties/general
