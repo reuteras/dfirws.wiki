@@ -1,4 +1,4 @@
-Didier Stevens tools are available under *C:\Tools\DidierStevens*.
+[Didier Stevens](https://github.com/DidierStevens/DidierStevensSuite) tools are available under *C:\Tools\DidierStevens*.
 
 Below is a collection of links to ISC Storm Center that uses the tools in Didier Stevens suite. All the examples can be run in dfirws. I have also added PDF:s for offline use.
 
