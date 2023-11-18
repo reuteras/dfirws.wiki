@@ -13,11 +13,12 @@ Trying to add Jupyter Notebooks under [setup/jupyter](https://github.com/reutera
 
 Below are sections similar to the [REMnux docs][rem] documentation with examples on how to use the tools included in dfirws.
 
-- Investigate [JavaScript](JavaScript)
-- Investigate [Office files](office)
-- Investigate [PDF](pdf)
-- Investigate [PowerShell](PowerShell)
-- Examples using [Didier Stevens tools](Didier_Stevens_tools)
+- [[Investigate JavaScript files]]
+- [[Investigate Office files]]
+- [[Investigate PDF files]]
+- [[Investigate PE files]]
+- [[Investigate PowerShell]]
+- Examples using [[Didier Stevens tools]]
 - [[General tools]]
 
 Read more about available [[tools]] here. If you miss a tool, find a problem och like to change a default configuration please submit an [issue](https://github.com/reuteras/dfirws/issues) on GitHub for better control and traceability.
