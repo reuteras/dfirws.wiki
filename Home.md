@@ -14,7 +14,7 @@ Below are sections similar to the [REMnux docs][rem] documentation with examples
 - Investigate [PDF](pdf)
 - Investigate [PowerShell](PowerShell)
 - Examples using [Didier Stevens tools](Didier_Stevens_tools)
-- [General tools](General_tools)
+- [[General tools]]
 
 Read more about available [[tools]] here. If you miss a tool, find a problem och like to change a default configuration please submit an [issue](https://github.com/reuteras/dfirws/issues) on GitHub for better control and traceability.
 
