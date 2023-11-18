@@ -1,13 +1,16 @@
 The following tools have to be manually enabled in *setup\config.txt*:
 
-- **apimonitor** - set *$WSDFIR_APIMONITOR="Yes"*
-- **cmder** - set *$WSDFIR_CMDER="Yes"*
-- **OpenJDK 11 for neo4j** - set *$WSDFIR_JAVA_JDK11="Yes"*
-- **LibreOffice** - set *$WSDFIR_LIBREOFFICE="Yes"*
-- **neo4j** - set *$WSDFIR_NEO4J="Yes"* (also requires WSDFIR_JAVA_JDK11 set to Yes)
-- **Zui** - set *$WSDFIR_ZUI="Yes"*
+- [apimonitor](http://www.rohitab.com/apimonitor) - set *$WSDFIR_APIMONITOR="Yes"* to install it every time or run **dfirws-install.ps1 --apimonitor**
+- [cmder](https://cmder.app/) - set *$WSDFIR_CMDER="Yes"* to install it every time or run **dfirws-install.ps1 --cmder**
+- [LibreOffice](https://libreoffice.org/) - set *$WSDFIR_LIBREOFFICE="Yes"* to install it every time or run **dfirws-install.ps1 --libreoffice**
+- [neo4j](https://neo4j.com/) - set *$WSDFIR_NEO4J="Yes"* to install it every time or run **dfirws-install.ps1 --neo4j**
+- [Zui](https://github.com/brimdata/zui) - set *$WSDFIR_ZUI="Yes"* to install it every time or run **dfirws-install.ps1 --zui**
 
 Programming languages:
 
-- GoLang - run **C:\downloads\golang.msi**
-- Ruby - run **C:\downloads\ruby.exe**
+- [GoLang](https://go.dev/) - run **dfirws-install.ps1 --golang**
+- [Ruby](https://www.ruby-lang.org/en/) - run **dfirws-install.ps1 --ruby**
+
+Other programs:
+
+- [Autopsy](https://www.sleuthkit.org/autopsy/) - run **dfirws-install.ps1 --autopsy**
