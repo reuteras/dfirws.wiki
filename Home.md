@@ -2,7 +2,7 @@
 
 The goal for [dfirws](https://github.com/reuteras/dfirws) is to have useful tools for DFIR and IR work in an easy to access way in a Windows Sandbox.
 
-Start by reading [[Getting started]] and continue with [[Customise dfirws]]. 
+Start by reading [[getting started]] and continue with [[customise dfirws]]. 
 
 Trying to add Jupyter Notebooks under [setup/jupyter](https://github.com/reuteras/dfirws/tree/main/setup/jupyter) to be able to automate investigations as much as possible. At the moment there are notebooks for
 
