@@ -1,3 +1,5 @@
 [[Home]]
 
-[[Getting started]] and [[customise dfirws]].
+[[Getting started]] and [[customise dfirws]]
+
+Use [[Jupyter notebooks]]
