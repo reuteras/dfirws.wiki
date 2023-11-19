@@ -8,12 +8,7 @@ Start by reading [[getting started]] and continue with [[customise dfirws]].
 
 ## Using dfirws
 
-Trying to add Jupyter Notebooks under [setup/jupyter](https://github.com/reuteras/dfirws/tree/main/setup/jupyter) to be able to automate investigations as much as possible. At the moment there are notebooks for
-
-- [Javascript](https://github.com/reuteras/dfirws/blob/main/setup/jupyter/javascript.ipynb)
-- [PDF](https://github.com/reuteras/dfirws/blob/main/setup/jupyter/pdf.ipynb)
-
-Below are sections similar to the [REMnux docs][rem] documentation with examples on how to use the tools included in dfirws.
+Look at the pages below depending on the type of file you would like to investigate. You can also look at the [[Jupyter notebooks]] that are available and that can help investigate some type of files.
 
 - [[Investigate JavaScript files]]
 - [[Investigate Office files]]
