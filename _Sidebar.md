@@ -10,7 +10,8 @@ Use [[Jupyter notebooks]] or look at tools and tips to investigate different fil
 - [[Investigate PE files]]
 - [[Investigate PowerShell]]
 
-More help
+## Tools
 
+- [[Tools]]
 - Examples using [[Didier Stevens tools]]
 - [[General tools]]
