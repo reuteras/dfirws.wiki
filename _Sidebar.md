@@ -2,4 +2,15 @@
 
 [[Getting started]] and [[customise dfirws]]
 
-Use [[Jupyter notebooks]]
+Use [[Jupyter notebooks]] or look at tools and tips to investigate different filetypes
+
+- [[Investigate JavaScript files]]
+- [[Investigate Office files]]
+- [[Investigate PDF files]]
+- [[Investigate PE files]]
+- [[Investigate PowerShell]]
+
+More help
+
+- Examples using [[Didier Stevens tools]]
+- [[General tools]]
