@@ -2,6 +2,8 @@
 
 [[Getting started]] and [[customise dfirws]]
 
+## Investigate files
+
 Use [[Jupyter notebooks]] or look at tools and tips to investigate different filetypes
 
 - [[Investigate JavaScript files]]
