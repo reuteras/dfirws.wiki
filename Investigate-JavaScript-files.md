@@ -4,6 +4,8 @@ You can use the following tools to inspect JavaScript:
 - [Visual Studio Code](https://code.visualstudio.com/) with [NodeJS](https://nodejs.org/en) and [jsdom](https://www.npmjs.com/package/jsdom)
 - [js-beautify](https://github.com/beautify-web/js-beautify) installed via Python pip
 
+There is also a [Jupyter Notebook](https://github.com/reuteras/dfirws/blob/main/setup/jupyter/pdf.ipynb) available.
+
 ## synchrony
 
 Save the script and only the script in a file, for example *malware.js*. Then run
