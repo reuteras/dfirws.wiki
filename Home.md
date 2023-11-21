@@ -20,7 +20,7 @@ Look at the pages below depending on the type of file you would like to investig
 
 Read more about available [[tools]] here. If you miss a tool, find a problem och like to change a default configuration please submit an [issue](https://github.com/reuteras/dfirws/issues) on GitHub for better control and traceability.
 
-This wiki is available in running sandboxes by clicking on the *dfirws wiki* link on the desktop:
+This wiki is also available in every running sandbox by clicking on the *dfirws wiki* link on the desktop:
 
 ![dfirws-wiki](https://github.com/reuteras/dfirws/assets/449846/85a69a3d-31e3-466f-8a93-bab6f061b734)
 
