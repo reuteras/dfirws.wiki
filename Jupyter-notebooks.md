@@ -2,3 +2,5 @@ Trying to add Jupyter Notebooks under [setup/jupyter](https://github.com/reutera
 
 - [Javascript](https://github.com/reuteras/dfirws/blob/main/setup/jupyter/javascript.ipynb)
 - [PDF](https://github.com/reuteras/dfirws/blob/main/setup/jupyter/pdf.ipynb)
+
+More inspiration can be found from [jupyter-collection](https://github.com/fr0gger/jupyter-collection/) by [fr0gger](https://github.com/fr0gger) and available locally under *C:\git\jupyter-collection*.
