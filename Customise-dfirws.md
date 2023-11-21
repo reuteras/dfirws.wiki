@@ -6,3 +6,4 @@ There are a couple of ways to configure and customise **dfirws**.
 
 To install a program for the current session you can use **dfirws-install.ps1**. In the image below the command **dfirws-install.ps1** is used to install [Obsidian](https://obsidian.md/).
 
+![dfirws-install](https://github.com/reuteras/dfirws/assets/449846/8bd5b5c0-e5f2-43e0-a168-ddbff95af191)
