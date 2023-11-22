@@ -22,6 +22,6 @@ Read more about available [[tools]] here. If you miss a tool, find a problem och
 
 This wiki is also available in every running sandbox by clicking on the *dfirws wiki* link on the desktop:
 
-![dfirws-wiki](https://github.com/reuteras/dfirws/assets/449846/85a69a3d-31e3-466f-8a93-bab6f061b734)
+![Shows the dfirws sandbox with the wiki running locally](images/wiki.png)
 
   [rem]: https://docs.remnux.org/discover-the-tools/examine+static+properties/general
