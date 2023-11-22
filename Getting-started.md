@@ -1,6 +1,6 @@
 First thing to do after [installing and downloading](https://github.com/reuteras/dfirws) is to start a sandbox. Select between **dfirws.wsb** that runs without network connection or if you need network access you can start **network_dfirws.wsb**. When the sandbox is running you shoud see a screen looking like:
  
-![screen](https://github.com/reuteras/dfirws/assets/449846/64631b2f-a702-46bd-b301-989b83e157d3)
+![screen](images/default.png)
 
 If you like to access a local version of this wiki click on *dfirws wiki*. If you like to use the [[Jupyter notebooks]] to investigate files click on *jupyter*.
 
