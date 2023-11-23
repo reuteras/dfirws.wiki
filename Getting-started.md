@@ -1,6 +1,10 @@
-First thing to do after [installing and downloading](https://github.com/reuteras/dfirws) is to start a sandbox. Select between **dfirws.wsb** that runs without network connection or if you need network access you can start **network_dfirws.wsb**. When the sandbox is running you shoud see a screen looking like:
+After [installing and downloading](https://github.com/reuteras/dfirws) it's time to start a sandbox. Select between **dfirws.wsb** and **network_dfirws.wsb**. The first one has no network access or the other one has network access. When the sandbox is running you should see this screen:
  
-![screen](images/default.png)
+![Default start screen](images/default.png)
+
+You can search for tools in the search bar (in this case Ghidra):
+
+![Search example](images/search.png)
 
 If you like to access a local version of this wiki click on *dfirws wiki*. If you like to use the [[Jupyter notebooks]] to investigate files click on *jupyter*.
 
