@@ -5,4 +5,4 @@
 
 Tools with their own pages:
 
-- [[Tools/Ghidra]]
+- [[Ghidra]]
