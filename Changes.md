@@ -2,6 +2,11 @@
 
 This changelog is for changes affecting the usage of the **dfirws** sandbox. Most updates to installed tools will not be listed here.
 
+## 2023-11-28
+
+- Add Ghidrathon (and related jed, flare-capa, capa-rules and capa_ghidra.py)
+- Update IO output limit for Jupyter Notebooks
+
 ## 2023-11-24
 
 - Added [Ares](https://github.com/bee-san/Ares) as a replacement for ciphey. Ciphey is being [deprecated](https://github.com/Ciphey/Ciphey/issues/764).
