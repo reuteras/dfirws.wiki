@@ -4,7 +4,6 @@ This changelog is for changes affecting the usage of the **dfirws** sandbox. Mos
 
 ## 2023-11-28
 
-- Add Ghidrathon (and related jed, flare-capa, capa-rules and capa_ghidra.py)
 - Update IO output limit for Jupyter Notebooks
 
 ## 2023-11-24
