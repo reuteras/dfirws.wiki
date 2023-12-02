@@ -14,6 +14,6 @@ Use [[Jupyter notebooks]] or look at tools and tips to investigate different fil
 
 ## Tools
 
-- [[Tools]]
+- [[Available tools]]
 - Examples using [[Didier Stevens tools]]
 - [[General tools]]
