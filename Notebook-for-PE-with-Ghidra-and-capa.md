@@ -1,4 +1,4 @@
-If you run this notebook you can view the results from a run with [capa][cap] on the file and then import the `JSON` output from **capa** to [Ghidra][ghi] with the help of [CapaExplorer][cae].
+If you run this notebook you can view the results from a run with [capa][cap] on the file and then import the `JSON` output from **capa** to [Ghidra][ghi] with the help of [CapaExplorer][cae]. The file analyzed below is [c0cb3a111965e1446e17f6077368164f324dc0f82333a534ee2826df57496bb7][c0c] which is the DDosia client for Windows updated in november of 2023 and it's written in [[GoLang]].
 
 When the notebook is done and **Ghidra** has started you can start the *Script Manager*:
 
@@ -24,6 +24,7 @@ You can also see the **capa** data in the *Listing* pane for the file.
 
 ![Listing pane showing data from capa](images/capa6.png)
 
+  [c0c]: https://www.virustotal.com/gui/file/c0cb3a111965e1446e17f6077368164f324dc0f82333a534ee2826df57496bb7
   [cae]: https://github.com/mari-mari/CapaExplorer
   [cap]: https://github.com/mandiant/capa
   [ghi]: https://github.com/NationalSecurityAgency/ghidra
