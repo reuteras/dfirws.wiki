@@ -24,7 +24,7 @@ You can also see the **capa** data in the *Listing* pane for the file.
 
 ![Listing pane showing data from capa](images/capa6.png)
 
-    [cae]: https://github.com/mari-mari/CapaExplorer
-    [cap]: https://github.com/mandiant/capa
-    [ghi]: https://github.com/NationalSecurityAgency/ghidra
+  [cae]: https://github.com/mari-mari/CapaExplorer
+  [cap]: https://github.com/mandiant/capa
+  [ghi]: https://github.com/NationalSecurityAgency/ghidra
 
