@@ -2,6 +2,12 @@
 
 This changelog is for changes affecting the usage of the **dfirws** sandbox. Most updates to installed tools will not be listed here.
 
+## 2023-12-02
+
+- Add Iaito from Radareorg (Reversing tools)
+- Logg startup times to *C:\tmp\start_sandbox.log*
+- Update [[Jupyter notebooks]] for PE files
+
 ## 2023-11-28
 
 - Update IO output limit for Jupyter Notebooks
