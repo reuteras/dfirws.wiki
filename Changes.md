@@ -2,6 +2,25 @@
 
 This changelog is for changes affecting the usage of the **dfirws** sandbox. Most updates to installed tools will not be listed here.
 
+## 2023-12-04
+
+- Add [box-js](https://github.com/CapacitorSet/box-js)
+- Add [pestudio](https://www.winitor.com/download)
+- Add [Exeinfo Pe](https://github.com/ExeinfoASL/ASL)
+- Add [email-analyzer.py](https://github.com/keraattin/EmailAnalyzer)
+- Add [aLEAPP](https://github.com/abrignoni/aLEAPP)
+- Add [iLEAPP](https://github.com/abrignoni/iLEAPP)
+- Add [MFTBrowser](https://github.com/kacos2000/MFT_Browser)
+- Add [RdpCacheStitcher](https://github.com/BSI-Bund/RdpCacheStitcher) by BSI 
+- Add [Sleuthkit](https://www.sleuthkit.org/sleuthkit/)
+- Download [Velociraptor](https://github.com/Velocidex/velociraptor)
+- Create new venv *dissect* and install package [dissect](https://www.fox-it.com/nl-en/dissect/) by FOX IT (NCCgroup)
+
+Added Git repositories:
+- https://github.com/mattifestation/CimSweep.git
+- https://github.com/swisscom/PowerSponse.git
+- https://github.com/ahmedkhlief/APT-Hunter.git
+
 ## 2023-12-02
 
 - Add Iaito from Radareorg (Reversing tools)
