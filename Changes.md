@@ -2,6 +2,10 @@
 
 This changelog is for changes affecting the usage of the **dfirws** sandbox. Most updates to installed tools will not be listed here.
 
+## 2023-12-05
+
+- Add two git repositories with sample files, [reuteras/dfirws-sample-files](https://github.com/reuteras/dfirws-sample-files) and [AndrewRathbun/DFIRArtifactMuseum](https://github.com/AndrewRathbun/DFIRArtifactMuseum) 
+
 ## 2023-12-04
 
 - Add [box-js](https://github.com/CapacitorSet/box-js)
