@@ -2,6 +2,10 @@
 
 This changelog is for changes affecting the usage of the **dfirws** sandbox. Most updates to installed tools will not be listed here.
 
+## 2023-12-08
+
+- Add [sorairolake/qrtool](https://github.com/sorairolake/qrtool)
+
 ## 2023-12-05
 
 - Add two git repositories with sample files, [reuteras/dfirws-sample-files](https://github.com/reuteras/dfirws-sample-files) and [AndrewRathbun/DFIRArtifactMuseum](https://github.com/AndrewRathbun/DFIRArtifactMuseum) 
