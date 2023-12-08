@@ -4,7 +4,8 @@ This changelog is for changes affecting the usage of the **dfirws** sandbox. Mos
 
 ## 2023-12-08
 
-- Add enrichment.ps1 that can be used to download lists of Tor exit nodes, Maxmind databases and more in the future.
+- Add script *ipexpand.py* to the sandbox.
+- Add *enrichment.ps1* that can be used to download lists of Tor exit nodes, Maxmind databases and more to be used in the sandbox during investigations. Data is stored in the folder *C:\Downloads\encrichment*.
 - Download Elasticsearch, Kibana, Logstash and some beats.
 - Add [sorairolake/qrtool](https://github.com/sorairolake/qrtool)
 
