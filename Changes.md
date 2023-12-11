@@ -2,6 +2,10 @@
 
 This changelog is for changes affecting the usage of the **dfirws** sandbox. Most updates to installed tools will not be listed here.
 
+## 2023-12-11
+
+- Update Python to 3.11.7
+
 ## 2023-12-08
 
 - Add script *ipexpand.py* to the sandbox.
