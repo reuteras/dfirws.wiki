@@ -12,6 +12,7 @@ Look at the pages below depending on the type of file you would like to investig
 
 - [[Investigate JavaScript files]]
 - [[Investigate Office files]]
+- [[Investigate OneNote file]]
 - [[Investigate PDF files]]
 - [[Investigate PE files]]
 - [[Investigate PowerShell]]
