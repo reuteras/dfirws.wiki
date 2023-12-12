@@ -107,6 +107,5 @@ The file opened at the *main* function in **dnSpy32**.
 
 ![dnspy32 opened the file](images/OneNote/one26.png)
 
-
-    [opy]: https://github.com/DidierStevens/Beta/blob/master/onedump.py
-    [pon]: https://pypi.org/project/pyOneNote/
+  [opy]: https://github.com/DidierStevens/Beta/blob/master/onedump.py
+  [pon]: https://pypi.org/project/pyOneNote/
