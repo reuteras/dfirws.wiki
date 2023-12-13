@@ -10,6 +10,7 @@ Start by reading [[getting started]] and continue with [[customise dfirws]]. Ins
 
 Look at the pages below depending on the type of file you would like to investigate. You can also look at the [[Jupyter notebooks]] that are available and that can help investigate some type of files.
 
+- [[Investigate Email]]
 - [[Investigate JavaScript files]]
 - [[Investigate Office files]]
 - [[Investigate OneNote file]]

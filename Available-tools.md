@@ -6,3 +6,4 @@
 Tools with their own pages:
 
 - [[Ghidra]]
+- [[PatchaPalooza]]
