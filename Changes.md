@@ -2,6 +2,10 @@
 
 This changelog is for changes affecting the usage of the **dfirws** sandbox. Most updates to installed tools will not be listed here.
 
+## 2023-12-13
+
+- Switch to own fork of [PatchaPalooza](https://github.com/reuteras/PatchaPalooza) to get updates for December 2023.
+
 ## 2023-12-11
 
 - Update Python to 3.11.7
