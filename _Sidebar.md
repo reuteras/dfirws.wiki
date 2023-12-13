@@ -8,8 +8,10 @@
 
 Use [[Jupyter notebooks]] or look at tools and tips to investigate different filetypes
 
+- [[Investigate Email]]
 - [[Investigate JavaScript files]]
 - [[Investigate Office files]]
+- [[Investigate OneNote file]]
 - [[Investigate PDF files]]
 - [[Investigate PE files]]
 - [[Investigate PowerShell]]
