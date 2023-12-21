@@ -2,6 +2,10 @@
 
 This changelog is for changes affecting the usage of the **dfirws** sandbox. Most updates to installed tools will not be listed here.
 
+## 2023-12-21
+
+- Add Yara rules from [Yara Forge](https://yarahq.github.io/). Currently available under *C:\data\packages\* in the directories *core*, *extended* and *full*.
+
 ## 2023-12-18
 
 - Add [evtx_dump](https://github.com/omerbenamram/evtx)
