@@ -2,6 +2,14 @@
 
 This changelog is for changes affecting the usage of the **dfirws** sandbox. Most updates to installed tools will not be listed here.
 
+## 2023-12-28
+
+- Install both Ghidra 10.4 and the latest version (currently 11.0).
+- Download h2database for use with Ghidra BSIM (also download h2.pdf).
+- Add [AuthLogParser](https://github.com/YosfanEilay/AuthLogParser/) repo.
+- Add [Shadow-Pulse](https://github.com/StrangerealIntel/Shadow-Pulse) repo with information about ransomware.
+- Add [CaRT (Compressed and RC4 Transport)](https://github.com/CybercentreCanada/cart) package from pypi. The CaRT file format is used to store/transfer malware and its associated metadata. It neuters the malware so it cannot be executed and encrypts it so anti-virus software cannot flag the CaRT file as malware.
+
 ## 2023-12-21
 
 - Add Yara rules from [Yara Forge](https://yarahq.github.io/). Currently available under *C:\data\packages\* in the directories *core*, *extended* and *full*.
