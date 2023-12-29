@@ -2,6 +2,13 @@
 
 This changelog is for changes affecting the usage of the **dfirws** sandbox. Most updates to installed tools will not be listed here.
 
+## 2023-12-29
+
+- Add repo from JPCERT named [Tool Analysis Result Sheet](https://github.com/JPCERTCC/ToolAnalysisResultSheet), run ** ToolAnalysisResultSheet.ps1** to start a local web server with its content.
+- Add Rust and the tool [dfir-toolkit](https://github.com/dfir-dd/dfir-toolkit) that is written in Rust.
+- Add [Volatility Workbench](https://www.osforensics.com/tools/volatility-workbench.html) 2.1 and 3.
+- Add tools from Nirsoft for viewing browser data.
+
 ## 2023-12-28
 
 - Install both Ghidra 10.4 and the latest version (currently 11.0).
