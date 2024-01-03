@@ -4,7 +4,7 @@ This changelog is for changes affecting the usage of the **dfirws** sandbox. Mos
 
 ## 2024-01-03
 
-- Add support for having Kape in the sandbox. If you place your kape.zip in the *local* directory it will get installed and updated in *C:\Tools\KAPE*.
+- Add support for having [[KAPE]] in the sandbox. If you place your kape.zip in the *local* directory it will get installed and updated in *C:\Tools\KAPE*.
 
 ## 2023-12-29
 
