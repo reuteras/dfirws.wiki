@@ -9,7 +9,7 @@ The best way to use KAPE in dfirws is to only run the modules inside the sandbox
 
 This example uses the *Windows Laptop Image* from [2019 Digital Forensics Downloads](https://cci.calpoly.edu/2019-digital-forensics-downloads) from [California Cybersecurity Institute](https://cci.calpoly.edu/).
 
-First open a **PowerShell** window with administrative privileges and mount the image:
+First open a **PowerShell** window with administrative privileges and mount the downloaded E01-image:
 
 ```bash
 aim_cli.exe --readonly --filename='<path to>\Laptop Image\Craig Tucker Desktop.E01' --mount
@@ -24,14 +24,14 @@ Contains volume \\?\Volume{2cd00884-0000-0000-0000-100000000000}\
 Virtual disk created. Press Ctrl+C to remove virtual disk and exit.
 ```
 
-In a separate **PowerShell** window with administrative privileges run:
+In a separate **PowerShell** window with administrative privileges change current directory to where you have KAPE installed and run:
 
 ```bash
 cd <KAPE directory>
 .\kape.exe --tsource E: --tdest <path to>\dfirws\readonly\kape --tflush --target !SANS_Triage
 ```
 
-Then in a running dfirws sandbox start *PowerShell* and run:
+After getting the data it is now possible to use KAPE in the dfirws sandbox. Start a sandbox and in the sandbox start *PowerShell*. There you have to install KAPE and then you can use kape (or gkape for a GUI) to extract information.
 
 ```bash
 dfirws-install.ps1 --kape
@@ -56,7 +56,7 @@ d----          2024-01-03    14:41                SUMDatabase
 
 ```
 
-To look at csv-files you could use **EZViewer.exe**:
+In the output directory there will be many result files. To look at csv-files you could for instance use **EZViewer.exe** from Eric Zimmerman:
 
 ```bash
 EZViewer.exe C:\Users\WDAGUtilityAccount\Desktop\kape\ProgramExecution\20240103134040_PECmd_Output_Timeline.csv
