@@ -28,7 +28,7 @@ In a separate **PowerShell** window with administrative privileges run:
 
 ```bash
 cd <KAPE directory>
- .\kape.exe --tsource E: --tdest <path to>\dfirws\readonly\kape --tflush --target !SANS_Triage
+.\kape.exe --tsource E: --tdest <path to>\dfirws\readonly\kape --tflush --target !SANS_Triage
 ```
 
 Then in a running dfirws sandbox start *PowerShell* and run:
