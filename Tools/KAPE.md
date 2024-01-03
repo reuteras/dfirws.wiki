@@ -5,6 +5,63 @@
 
 The best way to use KAPE in dfirws is to only run the modules inside the sandbox and run the targets outside of the sandbox.
 
+## Example
+
+This example uses the *Windows Laptop Image* from [2019 Digital Forensics Downloads](https://cci.calpoly.edu/2019-digital-forensics-downloads) from [California Cybersecurity Institute](https://cci.calpoly.edu/).
+
+First open a **PowerShell** window with administrative privileges and mount the image:
+
+```bash
+aim_cli.exe --readonly --filename='<path to>\Laptop Image\Craig Tucker Desktop.E01' --mount
+Opening image file '<path to>\Laptop Image\Craig Tucker Desktop.E01' with format provider 'LibEwf'...
+Image virtual size is 60,0 GB
+Mounting as virtual disk...
+Device number 000000
+Device is \\?\PhysicalDrive2
+
+Contains volume \\?\Volume{2cd00884-0000-0000-0000-100000000000}\
+  Mounted at E:\
+Virtual disk created. Press Ctrl+C to remove virtual disk and exit.
+```
+
+In a separate **PowerShell** window with administrative privileges run:
+
+```bash
+cd <KAPE directory>
+ .\kape.exe --tsource E: --tdest <path to>\dfirws\readonly\kape --tflush --target !SANS_Triage
+```
+
+Then in a running dfirws sandbox start *PowerShell* and run:
+
+```bash
+dfirws-install.ps1 --kape
+cd 'C:\Program Files\KAPE\'
+.\kape.exe --msource C:\Users\WDAGUtilityAccount\Desktop\readonly\kape --mdest C:\Users\WDAGUtilityAccount\Desktop\kape --mflush --module Bulk_extractor,Chainsaw,!EZParser,Events-Ripper,Hayabusa,RegRipper --gui
+(default) PS C:\Program Files\KAPE> dir ~\Desktop\kape\
+
+    Directory: C:\Users\WDAGUtilityAccount\Desktop\kape
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----          2024-01-03    14:40                EventLogs
+d----          2024-01-03    14:40                FileDeletion
+d----          2024-01-03    14:40                FileFolderAccess
+d----          2024-01-03    14:40                FileSystem
+d----          2024-01-03    14:40                ProgramExecution
+d----          2024-01-03    14:40                Registry
+d----          2024-01-03    14:40                SQLDatabases
+d----          2024-01-03    14:41                SRUMDatabase
+d----          2024-01-03    14:41                SUMDatabase
+-a---          2024-01-03    14:41          16649 2024-01-03T13_40_21_8154977_ConsoleLog.txt
+
+```
+
+To look at csv-files you could use **EZViewer.exe**:
+
+```bash
+EZViewer.exe C:\Users\WDAGUtilityAccount\Desktop\kape\ProgramExecution\20240103134040_PECmd_Output_Timeline.csv
+```
+
 ## Image mounting
 
 KAPE recommends using [Arsenal Image Mounter](https://arsenalrecon.com/downloadsI) (AIM) over tools like FTK Imager. Arsenal Image Mounter is distributed via MEGA.nz and can't easily be added to DFIRWS so you have to download it manually if it is needed. The driver for AIM requires a reboot and it is therefore not suitable for the DFIRWS sandbox. It is still relevant for when there is an installation option for virtual machines.
