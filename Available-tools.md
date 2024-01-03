@@ -6,4 +6,5 @@
 Tools with their own pages:
 
 - [[Ghidra]]
+- [[KAPE]]
 - [[PatchaPalooza]]
