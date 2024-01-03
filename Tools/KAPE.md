@@ -1,0 +1,1 @@
+[KAPE](https://ericzimmerman.github.io/KapeDocs/#!index.md) recommends using [Arsenal Image Mounter](https://arsenalrecon.com/downloadsI) over tools like FTK Imager. Arsenal Image Mounter is distributed via MEGA.nz and can't easily be added to DFIRWS so you have to download it manually if it is needed.
