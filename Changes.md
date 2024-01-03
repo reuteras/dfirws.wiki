@@ -2,6 +2,10 @@
 
 This changelog is for changes affecting the usage of the **dfirws** sandbox. Most updates to installed tools will not be listed here.
 
+## 2024-01-03
+
+- Add support for having Kape in the sandbox. If you place your kape.zip in the *local* directory it will get installed and updated in *C:\Tools\KAPE*.
+
 ## 2023-12-29
 
 - Add repo from JPCERT named [Tool Analysis Result Sheet](https://github.com/JPCERTCC/ToolAnalysisResultSheet), run ** ToolAnalysisResultSheet.ps1** to start a local web server with its content.
