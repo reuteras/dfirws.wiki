@@ -2,6 +2,11 @@
 
 This changelog is for changes affecting the usage of the **dfirws** sandbox. Most updates to installed tools will not be listed here.
 
+## 2024-01-04
+
+- Add Perl to the sandbox. This way it is possible to test code from Perl based malware.
+- Add script to enable Ghidrathon in [[Ghidra]].
+
 ## 2024-01-03
 
 - Add support for having [[KAPE]] in the sandbox. If you place your kape.zip in the *local* directory it will get installed and updated in *C:\Tools\KAPE*.
