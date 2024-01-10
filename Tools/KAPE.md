@@ -1,11 +1,15 @@
 
 - [KAPE documentation](https://ericzimmerman.github.io/KapeDocs/#!index.md)
 
-**Notice:** For Kape to be installed and available you will have to place your copy of kape.zip in the *local* subdirectory and then run **.\downloadFiles.ps1** or **.\downloadFiles.ps1 --kape**.
+**Notice:** For Kape to be installed and available you will have to place your copy of kape.zip in the *local* subdirectory and then run **.\downloadFiles.ps1** or **.\downloadFiles.ps1 --kape**. You also have to install the following package on the host:
+
+```bash
+winget install Microsoft.DotNet.Runtime.6
+```
 
 ## Usage
 
-The best way to use KAPE in dfirws is to only run the modules inside the sandbox and run the targets outside of the sandbox.
+The best way to use KAPE in dfirws is to only run the *modules* part of KAPE inside the sandbox and run the *targets* part outside of the sandbox.
 
 ## Example
 
