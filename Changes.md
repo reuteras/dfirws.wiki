@@ -5,6 +5,7 @@ This changelog is for changes affecting the usage of the **dfirws** sandbox. Mos
 ## 2024-01-15
 
 - Add [CanaryTokenScanner.py](https://github.com/0xNslabs/CanaryTokenScanner/)
+- Fix installation of Visual Studio Code so it isn't associated with any filetypes to avoid questions about using it or Python for .py-files.
 
 ## 2024-01-04
 
