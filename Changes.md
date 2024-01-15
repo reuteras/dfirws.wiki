@@ -2,6 +2,10 @@
 
 This changelog is for changes affecting the usage of the **dfirws** sandbox. Most updates to installed tools will not be listed here.
 
+## 2024-01-15
+
+- Add [CanaryTokenScanner.py](https://github.com/0xNslabs/CanaryTokenScanner/)
+
 ## 2024-01-04
 
 - Add Perl to the sandbox. This way it is possible to test code from Perl based malware.
