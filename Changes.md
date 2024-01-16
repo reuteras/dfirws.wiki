@@ -2,6 +2,11 @@
 
 This changelog is for changes affecting the usage of the **dfirws** sandbox. Most updates to installed tools will not be listed here.
 
+## 2024-01-16
+
+- Download [Adalanche](https://github.com/lkarlslund/Adalanche) to the sandbox. Description: *Active Directory ACL Visualizer and Explorer - who's really Domain Admin?*
+- Make it possible to now download and install jep and ghidrathon to save time if not needed.
+
 ## 2024-01-15
 
 - Add [CanaryTokenScanner.py](https://github.com/0xNslabs/CanaryTokenScanner/)
