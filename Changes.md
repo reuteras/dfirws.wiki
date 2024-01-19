@@ -2,6 +2,11 @@
 
 This changelog is for changes affecting the usage of the **dfirws** sandbox. Most updates to installed tools will not be listed here.
 
+## 2024-01-19
+
+- Add git repo [iShutdown](https://github.com/KasperskyLab/iShutdown) see the blog post [A lightweight method to detect potential iOS malware](https://securelist.com/shutdown-log-lightweight-ios-malware-detection-method/111734/).
+- Made the update script much faster making it easier to keep the tools updated.
+
 ## 2024-01-16
 
 - Download [Adalanche](https://github.com/lkarlslund/Adalanche) to the sandbox. Description: *Active Directory ACL Visualizer and Explorer - who's really Domain Admin?*
