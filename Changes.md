@@ -2,6 +2,12 @@
 
 This changelog is for changes affecting the usage of the **dfirws** sandbox. Most updates to installed tools will not be listed here.
 
+## 2024-01-22
+
+- **Important:** The template for the sandbox files have been updated to add *C:\enrichment*.
+- Install option *--wireshark* has been added to **dfirws-install.ps1* which also adds a configuration to enable GeoIP if Maxmind is available.
+- If dark mode is enabled, **Notepad++** will start with dark mode.
+
 ## 2024-01-19
 
 - Add git repo [iShutdown](https://github.com/KasperskyLab/iShutdown) see the blog post [A lightweight method to detect potential iOS malware](https://securelist.com/shutdown-log-lightweight-ios-malware-detection-method/111734/).
