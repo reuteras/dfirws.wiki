@@ -2,9 +2,14 @@
 
 This changelog is for changes affecting the usage of the **dfirws** sandbox. Most updates to installed tools will not be listed here.
 
+## 2024-01-24
+
+- Move **Malcat** from *C:\Tools* to C:\Program files* since the program writes data and configuration to the installation directory.
+- Add the GitHub repository [TrimarcJake/BlueTuxedo](https://github.com/TrimarcJake/BlueTuxedo.git).
+
 ## 2024-01-22
 
-- **Important:** The template for the sandbox files have been updated to add *C:\enrichment*.
+- **Important:** The template for the sandbox files have been updated to add *C:\enrichment*. Add it yourself from the template or remove the *.wsb* files and run **.\createSandboxConfig.ps1** again.
 - Install option *--wireshark* has been added to **dfirws-install.ps1* which also adds a configuration to enable GeoIP if Maxmind is available.
 - If dark mode is enabled, **Notepad++** will start with dark mode.
 
