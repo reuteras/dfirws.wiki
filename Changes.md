@@ -6,6 +6,7 @@ This changelog is for changes affecting the usage of the **dfirws** sandbox. Mos
 
 - Move **Malcat** from *C:\Tools* to C:\Program files* since the program writes data and configuration to the installation directory.
 - Add the GitHub repository [TrimarcJake/BlueTuxedo](https://github.com/TrimarcJake/BlueTuxedo.git).
+- Add Python venv with [clearbluejar/ghidrecomp](https://github.com/clearbluejar/ghidrecomp).
 
 ## 2024-01-22
 
