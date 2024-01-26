@@ -2,6 +2,10 @@
 
 This changelog is for changes affecting the usage of the **dfirws** sandbox. Most updates to installed tools will not be listed here.
 
+## 2024-01-26
+
+- Add Visual Studio dumpbin tools via the repo [Delphier/dumpbin](https://github.com/Delphier/dumpbin). 
+
 ## 2024-01-24
 
 - Move **Malcat** from *C:\Tools* to C:\Program files* since the program writes data and configuration to the installation directory.
