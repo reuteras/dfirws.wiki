@@ -16,6 +16,7 @@ Use [[Jupyter notebooks]] or look at tools and tips to investigate different fil
 - [[Investigate PDF files]]
 - [[Investigate PE files]]
 - [[Investigate PowerShell]]
+- [[Network forensics]]
 - [[Windows forensics]]
 
 ## Tools
