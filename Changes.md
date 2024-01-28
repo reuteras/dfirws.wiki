@@ -2,6 +2,18 @@
 
 This changelog is for changes affecting the usage of the **dfirws** sandbox. Most updates to installed tools will not be listed here.
 
+## 2024-01-28
+
+- Links in the *dfirws* folder on the desktop to Zimmerman tools.
+- More Zimmerman tools are copied to *Program Files* during sandbox start to be able to write files in their respective installation directory.
+- If the **enrichment.ps1** script is used, then **iisGeolocate** will get the latest database from Maxmind.
+- Add default configuration for xelfviewer and hasher.
+- Move configuration files to *local* directory. Defaults are used if no custom one has been created.
+- Fixed script **recaf.bat**
+- Fix download and unpack of **pestudio** and **hayabusa**.
+- Since the sandbox has no permanent storage the license for most Sysinternal scripts have been accepted. Please read the license and EULA on your regular desktop computer.
+- Modify **dfirws-install.ps1** to use **PowerShell** *switch* statements instead of custom *--switch* statements. Now it is possible to use tab-complete and also to list options by running **Get-Help dfirws-install.ps1**.
+
 ## 2024-01-26
 
 - Add Visual Studio dumpbin tools via the repo [Delphier/dumpbin](https://github.com/Delphier/dumpbin). 
