@@ -8,6 +8,7 @@
 
 Use [[Jupyter notebooks]] or look at tools and tips to investigate different filetypes
 
+- [[File system forensics and data recovery]]
 - [[Investigate Email]]
 - [[Investigate JavaScript files]]
 - [[Investigate Office files]]
