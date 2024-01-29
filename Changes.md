@@ -2,6 +2,10 @@
 
 This changelog is for changes affecting the usage of the **dfirws** sandbox. Most updates to installed tools will not be listed here.
 
+## 2024-01-29
+
+- Add more links to the *dfirws* folder on the desktop, now for Sysinternals and Didier Stevens tools. Also more comments to help describe some of the tools. More to come later.
+
 ## 2024-01-28
 
 - Links in the *dfirws* folder on the desktop to Zimmerman tools.
