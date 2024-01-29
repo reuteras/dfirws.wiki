@@ -1,6 +1,6 @@
 [[Home]]
 
-[[Getting started]] and [[customise dfirws]]
+[[Getting started]] and [[customise dfirws]]. Also look at [[Samples]] to test the included tools.
 
 [[Changes]]
 
