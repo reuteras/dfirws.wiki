@@ -9,4 +9,4 @@ The following locally available GitHub repositories include samples of different
 
 ## Disk images
 
-- [Sysinternals case](https://archive.org/download/sysinternals-case) at archive.org
+- [Sysinternals case](https://archive.org/download/sysinternals-case) at archive.org. See [Dissect vs SysInternals Case Part 1](https://github.com/reuteras/dfirws/files/14082847/Dissect.vs.SysInternals.Case.Part.1_.Planning.and.Testing.Pending.Investigations.pdf) and [part 2](https://github.com/reuteras/dfirws/files/14082851/Dissect.vs.SysInternals.Case.Part.2.Pending.Investigations.pdf). Available online at [Dissect vs SysInternals Case Part 1: Planning and Testing](https://ihack.blue/archives/359) and [Dissect vs SysInternals Case, Part 2](https://ihack.blue/archives/397)
