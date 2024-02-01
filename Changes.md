@@ -2,6 +2,18 @@
 
 This changelog is for changes affecting the usage of the **dfirws** sandbox. Most updates to installed tools will not be listed here.
 
+## 2024-02-01
+
+- Add option to add oh-my-posh and NerdFonts
+- Switch venv pySigma to venv sigma-cli
+- Autocomplete added for some Rust tools
+- Add Rust based tools:  mft2bodyfile and usnjrnl
+- Add script to download PowerShell modules
+- Add iShutdown to Path
+- Always add PersistenceSniper to Path
+- Copy AuthLogParser to Program Files
+- Updated links to programs in the *dfirws* folder on the desktop. Clicking on links now runs the cli commands to output help information.
+
 ## 2024-01-29
 
 - Add more links to the *dfirws* folder on the desktop, now for Sysinternals and Didier Stevens tools. Also more comments to help describe some of the tools. More to come later.
