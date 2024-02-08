@@ -2,6 +2,10 @@
 
 This changelog is for changes affecting the usage of the **dfirws** sandbox. Most updates to installed tools will not be listed here.
 
+## 2024-02-08
+
+- First support for using downloaded files to build a VM with VMware Workstation is done. Documentation will come later.
+
 ## 2024-02-01
 
 - Add option to add oh-my-posh and NerdFonts
