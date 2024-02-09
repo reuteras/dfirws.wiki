@@ -2,6 +2,11 @@
 
 This changelog is for changes affecting the usage of the **dfirws** sandbox. Most updates to installed tools will not be listed here.
 
+## 2024-02-09
+
+- Add MemProcFS to sandbox. Also add Dokany.
+- It is now possible to create a VM.
+ 
 ## 2024-02-08
 
 - First support for using downloaded files to build a VM with VMware Workstation is done. Documentation will come later.
