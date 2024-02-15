@@ -2,9 +2,20 @@
 
 This changelog is for changes affecting the usage of the **dfirws** sandbox. Most updates to installed tools will not be listed here.
 
+## 2024-02-15
+
+- Move configuration files to *local* and defaults to *local\defaults*
+- Better handling of fonts and oh-my-posh settings
+- Added [tabby.sh](https://tabby.sh)
+- Added ruff and shellcheck extensions to Visual Studio code
+- Gollum is not started on boot, only after clicking the link
+- Added [rexi](https://github.com/royreznik/rexi) for testing regular expressions
+- Added [shodan cli](https://github.com/achillean/shodan-python)
+- Added [DC3-MWCP](https://github.com/dod-cyber-crime-center/DC3-MWCP) venv
+
 ## 2024-02-09
 
-- Add MemProcFS to sandbox. Also add Dokany.
+- Add [MemProcFS](https://github.com/ufrisk/MemProcFS) to sandbox. Also add [Dokany](https://github.com/dokan-dev/dokany).
 - It is now possible to create a VM.
  
 ## 2024-02-08
