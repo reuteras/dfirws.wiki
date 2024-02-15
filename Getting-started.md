@@ -10,7 +10,7 @@ If you like to access a local version of this wiki click on *dfirws wiki*. If yo
 
 Links to some of the installed tools can be found if open the folder *dfirws* on the desktop. (**Help wanted:** If you have any suggestions on how to make it easier to find the tools please create an [issue](https://github.com/reuteras/dfirws/issues)).
 
-Tools are generally found under *C:\Tools* if they don't require a setup. Installed tools are installed in their default location (*C:\Program files* in most cases). Python based tools are in virtual environments under *C:\venv*. Git repositories are stored under *C:\git*.
+Tools are generally found under *C:\Tools* if they don't require a setup. Installed tools are installed in their default location (*C:\Program files* in most cases). Python based tools are in virtual environments under *C:\venv*. Git repositories are stored under *C:\git*. If you have opted in to download data for enrichment it is available under *C:\enrichment*.
 
 ## Security
 
