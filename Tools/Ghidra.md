@@ -13,4 +13,4 @@ Currently the versions installed are 10.4 with the extensions mentioned above. T
 
 ## Ghidrathon and capa
 
-Ghidrathon is available to install in the sandbox. At the moment there are still some problems to get the [capa_ghidra.py](https://github.com/mandiant/capa/tree/master/capa/ghidra) script to work. There are code missing in the package `flare-capa` from pypi. After manually adding them there are problems importing `ghidra.app.cmd.label.CreateNamespacesCmd`. Importing that functions works when using `capaexplorer.py` with the built in Jython in Ghidra. 
+Ghidrathon is available to install and use in the sandbox. 
