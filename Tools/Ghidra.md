@@ -13,4 +13,4 @@ Currently the versions installed are 10.4 with the extensions mentioned above. T
 
 ## Ghidrathon and capa
 
-Ghidrathon is available to install and use in the sandbox. 
+Ghidrathon is available to install and use in the sandbox. An introduction can be found in this Mandiant blog post, [Riding Dragons: capa Harnesses Ghidra](https://www.mandiant.com/resources/blog/capa-harnesses-ghidra). [capa-harnessess-ghidra.pdf](https://github.com/reuteras/dfirws/files/14331165/capa-harnessess-ghidra.pdf)
