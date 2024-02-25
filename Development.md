@@ -8,3 +8,7 @@
 ## Releases
 
 The goal is to start doing releases of dfirws.
+
+## Samples
+
+Samples should be available for as many tools as possible.
