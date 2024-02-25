@@ -2,6 +2,14 @@
 
 This changelog is for changes affecting the usage of the **dfirws** sandbox. Most updates to installed tools will not be listed here.
 
+## 2024-02-25
+
+- Add plugins to sigma in venv sigma-cli
+
+## 2024-02-19
+
+- Fix capa integration in Ghidra with ghidrathon
+
 ## 2024-02-15
 
 - Move configuration files to *local* and defaults to *local\defaults*
