@@ -2,6 +2,12 @@
 
 This changelog is for changes affecting the usage of the **dfirws** sandbox. Most updates to installed tools will not be listed here.
 
+## 2024-02-27
+
+- Add jpterm
+- Add toolong (tl)
+- Add option to auto hide toolbar (defaults to hide)
+
 ## 2024-02-25
 
 - Add plugins to sigma in venv sigma-cli
