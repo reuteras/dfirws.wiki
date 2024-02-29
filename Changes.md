@@ -7,7 +7,7 @@ This changelog is for changes affecting the usage of the **dfirws** sandbox. Mos
 - Add simple script pst-extrac.py to extract msg-files from pst-files. Also save all attachments (added venv aspose).
 - Add fx and gron for JSON
 - Add gpg4win
-- Add BinaryNinja
+- Add BinaryNinja-Free for test
 - Split office and email in the dfirws link folder on the desktop
 
 ## 2024-02-27
