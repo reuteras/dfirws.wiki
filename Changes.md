@@ -2,6 +2,28 @@
 
 This changelog is for changes affecting the usage of the **dfirws** sandbox. Most updates to installed tools will not be listed here.
 
+## 2024-02-29
+
+- Add simple script pst-extrac.py to extract msg-files from pst-files. Also save all attachments (added venv aspose).
+- Add fx and gron for JSON
+- Add gpg4win
+- Add BinaryNinja-Free for test
+- Split office and email in the dfirws link folder on the desktop
+
+## 2024-02-27
+
+- Add jpterm
+- Add toolong (tl)
+- Add option to auto hide toolbar (defaults to hide)
+
+## 2024-02-25
+
+- Add plugins to sigma in venv sigma-cli
+
+## 2024-02-19
+
+- Fix capa integration in Ghidra with ghidrathon
+
 ## 2024-02-15
 
 - Move configuration files to *local* and defaults to *local\defaults*
