@@ -2,6 +2,13 @@
 
 This changelog is for changes affecting the usage of the **dfirws** sandbox. Most updates to installed tools will not be listed here.
 
+## 2024-03-04
+
+- Install full regipy in separate venv
+- Add gootloader and Sigma-Rules git repositories.
+- Moved yara-forge rules to _C:\enrichment_ from _C:\Data_
+- Use **.\downloadFiles.ps1 -Enrichment** instead of **.\enrichment.ps1**
+
 ## 2024-02-29
 
 - Add simple script pst-extrac.py to extract msg-files from pst-files. Also save all attachments (added venv aspose).
