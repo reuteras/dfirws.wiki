@@ -1,4 +1,4 @@
-# Changelogpy
+# Changelog
 
 This changelog is for changes affecting the usage of the **dfirws** sandbox. Most updates to installed tools will not be listed here.
 
