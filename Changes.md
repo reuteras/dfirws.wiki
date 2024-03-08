@@ -5,6 +5,7 @@ This changelog is for changes affecting the usage of the **dfirws** sandbox. Mos
 ## 2024-03-08
 
 - Added [malwarebazaar](https://github.com/3c7/bazaar) - a cli tool to access [MalwareBazaar](https://bazaar.abuse.ch/).
+- Also added [malware-bazaar-advanced-search](https://github.com/montysecurity/malware-bazaar-advanced-search) introduced [here](https://montysecurity.medium.com/hunting-cobalt-strike-lnk-loaders-f3c407a991c0)
 - Add [pdfalyzer](https://github.com/michelcrypt4d4mus/pdfalyzer)
 
 ## 2024-03-05
