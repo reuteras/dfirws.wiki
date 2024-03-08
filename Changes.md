@@ -2,6 +2,11 @@
 
 This changelog is for changes affecting the usage of the **dfirws** sandbox. Most updates to installed tools will not be listed here.
 
+## 2024-03-08
+
+- Added [malwarebazaar](https://github.com/3c7/bazaar) - a cli tool to access [MalwareBazaar](https://bazaar.abuse.ch/).
+- Add [pdfalyzer](https://github.com/michelcrypt4d4mus/pdfalyzer)
+
 ## 2024-03-05
 
 - Added [peepdf-3](https://github.com/digitalsleuth/peepdf-3) in a separate venv with pyreadline and stpyv8 installed.
