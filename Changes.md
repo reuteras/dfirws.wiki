@@ -2,6 +2,14 @@
 
 This changelog is for changes affecting the usage of the **dfirws** sandbox. Most updates to installed tools will not be listed here.
 
+## 2024-03-13
+
+- Added Chrome, Firefox and Tor browser
+- Added DCode
+- Added HFS
+- Added Maltego
+- Add option to add programs in the dfirws folder to the start menu (enabled in default config)
+
 ## 2024-03-08
 
 - Added [malwarebazaar](https://github.com/3c7/bazaar) - a cli tool to access [MalwareBazaar](https://bazaar.abuse.ch/).
