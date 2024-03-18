@@ -2,9 +2,22 @@
 
 This changelog is for changes affecting the usage of the **dfirws** sandbox. Most updates to installed tools will not be listed here.
 
+## 2024-03-17
+
+- Added Veracrypt
+- Added Google magika, AI based version of the file command.
+- Added ClamAV. Freshclam is also an option to **downloadFiles.ps1**
+
+## 2024-03-15
+
+- IPinfo.io added as an option to enrichment
+- Added helper script to show automation if a file Quarantine.zip exits in the _readonly_ folder.
+- Content of dfirws folder are now added to the Start menu. Can be disabled.
+
 ## 2024-03-13
 
 - Added Chrome, Firefox and Tor browser
+- Added Putty
 - Added DCode
 - Added HFS
 - Added Maltego
