@@ -2,6 +2,12 @@
 
 This changelog is for changes affecting the usage of the **dfirws** sandbox. Most updates to installed tools will not be listed here.
 
+
+## 2024-03-21
+
+- Add [ingestr](https://bruin-data.github.io/ingestr/)
+- Start adding more programs to context menus. 
+
 ## 2024-03-17
 
 - Added Veracrypt
