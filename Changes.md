@@ -2,6 +2,10 @@
 
 This changelog is for changes affecting the usage of the **dfirws** sandbox. Most updates to installed tools will not be listed here.
 
+## 2024-03-22
+
+- Add Foxit Reader as an installable option for **dfirws-install.ps1**
+- Context menu options for .js, .pdf and Office files
 
 ## 2024-03-21
 
