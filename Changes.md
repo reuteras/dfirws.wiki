@@ -7,7 +7,7 @@ This changelog is for changes affecting the usage of the **dfirws** sandbox. Mos
 - Added VLC
 - Added PowerShell module ImportExcel
 - Added DBeaver
-- Added GoLang package install and added protodump.
+- Added GoLang package install and added protodump. **Requires** that you create new .wsb files for it to work!
 
 ## 2024-04-01
 
