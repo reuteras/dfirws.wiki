@@ -2,6 +2,10 @@
 
 This changelog is for changes affecting the usage of the **dfirws** sandbox. Most updates to installed tools will not be listed here.
 
+## 2024-04-03
+
+- Add ZAProxy and Burp Suite
+
 ## 2024-04-02
 
 - Added VLC
