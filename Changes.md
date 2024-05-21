@@ -5,7 +5,6 @@ This changelog is for changes affecting the usage of the **dfirws** sandbox. Mos
 ## 2024-05-20
 
 - Switch to download release version of Zircolite.
-- Add [CuTE](https://github.com/PThorpe92/CuTE) tui for Curl.
 
 ## 2024-05-08
 
