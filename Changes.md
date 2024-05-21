@@ -2,6 +2,15 @@
 
 This changelog is for changes affecting the usage of the **dfirws** sandbox. Most updates to installed tools will not be listed here.
 
+## 2024-05-20
+
+- Switch to download release version of Zircolite.
+- Add [CuTE](https://github.com/PThorpe92/CuTE) tui for Curl.
+
+## 2024-05-08
+
+- Download some Obsidian plugins.
+
 ## 2024-04-20
 
 - Add repository cvelistV5 that contains CVE information in JSON format.
