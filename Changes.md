@@ -11,6 +11,9 @@ This changelog is for changes affecting the usage of the **dfirws** sandbox. Mos
 - Added alias `di` for `dfirws-install.ps1` to save typing
 - Added [fibratus](https://github.com/rabbitstack/fibratus) - An adversary tradecraft detection, protection, and hunting tool
 - Added [SSHniff](https://github.com/CrzPhil/SSHniff) - More information in the authors post, [SSH Keystroke Obfuscation Bypass](https://crzphil.github.io/posts/ssh-obfuscation-bypass/)
+- Added [Audacity](https://github.com/audacity/audacity)
+- Added [HiddenWave](https://github.com/techchipnet/HiddenWave) repository
+- Added [stego-lsb](https://pypi.org/project/stego-lsb/)
 
 ## 2024-09-03
 
