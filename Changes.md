@@ -6,6 +6,7 @@ This changelog is for changes affecting the usage of the **dfirws** sandbox. Mos
 
 - Add option _-verify_ do `downloadFiles.ps1` to verify that downloads are correct and tool are available in a running sandbox.
 - Add yq, yara-x
+- Add ffmpeg
 
 ## 2024-09-03
 
