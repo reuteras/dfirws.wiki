@@ -2,6 +2,11 @@
 
 This changelog is for changes affecting the usage of the **dfirws** sandbox. Most updates to installed tools will not be listed here.
 
+## 2024-09-12
+
+- Add option _-verify_ do `downloadFiles.ps1` to verify that downloads are correct and tool are available in a running sandbox.
+- Add yq, yara-x
+
 ## 2024-09-03
 
 - Add MSYS2 compiler and plugin for Visual Studio Code to use it.
