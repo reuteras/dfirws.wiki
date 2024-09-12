@@ -11,6 +11,7 @@ Use [[Jupyter notebooks]] or look at tools and tips to investigate different fil
 - [[File system forensics and data recovery]]
 - [[Investigate Email]]
 - [[Investigate JavaScript files]]
+- [[Investigate MSI-files]]
 - [[Investigate Office files]]
 - [[Investigate OneNote file]]
 - [[Investigate PDF files]]
