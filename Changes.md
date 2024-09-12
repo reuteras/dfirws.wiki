@@ -4,15 +4,17 @@ This changelog is for changes affecting the usage of the **dfirws** sandbox. Mos
 
 ## 2024-09-12
 
-- Add option _-verify_ do `downloadFiles.ps1` to verify that downloads are correct and tool are available in a running sandbox.
-- Add yq, yara-x
-- Add ffmpeg
-- Add alias `di` for `dfirws-install.ps1` to save typing
-- Add [fibratus](https://github.com/rabbitstack/fibratus) - An adversary tradecraft detection, protection, and hunting tool
+- Added the option _-verify_ do `downloadFiles.ps1` to verify that downloads are correct and tool are available in a running sandbox.
+- Added [yq](https://github.com/mikefarah/yq/)
+- Added [yara-x](https://github.com/VirusTotal/yara-x)
+- Added [ffmpeg](https://github.com/BtbN/FFmpeg-Builds) built for Windows
+- Added alias `di` for `dfirws-install.ps1` to save typing
+- Added [fibratus](https://github.com/rabbitstack/fibratus) - An adversary tradecraft detection, protection, and hunting tool
+- Added [SSHniff](https://github.com/CrzPhil/SSHniff) - More information in the authors post, [SSH Keystroke Obfuscation Bypass](https://crzphil.github.io/posts/ssh-obfuscation-bypass/)
 
 ## 2024-09-03
 
-- Add MSYS2 compiler and plugin for Visual Studio Code to use it.
+- Added MSYS2 compiler and plugin for Visual Studio Code to use it.
 
 ## 2024-05-20
 
@@ -24,11 +26,11 @@ This changelog is for changes affecting the usage of the **dfirws** sandbox. Mos
 
 ## 2024-04-20
 
-- Add repository cvelistV5 that contains CVE information in JSON format.
+- Added repository cvelistV5 that contains CVE information in JSON format.
 
 ## 2024-04-03
 
-- Add ZAProxy and Burp Suite
+- Added ZAProxy and Burp Suite
 
 ## 2024-04-02
 
