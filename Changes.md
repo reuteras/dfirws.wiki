@@ -8,6 +8,7 @@ This changelog is for changes affecting the usage of the **dfirws** sandbox. Mos
 - Add yq, yara-x
 - Add ffmpeg
 - Add alias `di` for `dfirws-install.ps1` to save typing
+- Add [fibratus](https://github.com/rabbitstack/fibratus) - An adversary tradecraft detection, protection, and hunting tool
 
 ## 2024-09-03
 
