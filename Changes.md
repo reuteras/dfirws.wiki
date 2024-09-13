@@ -2,6 +2,13 @@
 
 This changelog is for changes affecting the usage of the **dfirws** sandbox. Most updates to installed tools will not be listed here.
 
+## 2024-09-13
+
+- Added Google Earth Pro
+- Added [OSFMount](https://www.osforensics.com/tools/mount-disk-images.html)
+- Added installers for Tailscale, Wireguard and OpenVPN
+- Added [ngrok](https://ngrok.com)
+
 ## 2024-09-12
 
 - Added the option _-verify_ do `downloadFiles.ps1` to verify that downloads are correct and tool are available in a running sandbox.
