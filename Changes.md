@@ -2,6 +2,12 @@
 
 This changelog is for changes affecting the usage of the **dfirws** sandbox. Most updates to installed tools will not be listed here.
 
+## 2024-10-06
+
+- Add [takajo](https://github.com/Yamato-Security/takajo)
+- Add Intel driver for **hashcat**
+- Add DSpellCheck and NppMarkdownPanel plugins for **Notepad++**
+
 ## 2024-10-05
 
 - Add recbin based on the blog post [Windows RecycleBin Forensics](https://medium.com/@mehrnoush/windows-recyclebin-forensics-a0855b957a31)
