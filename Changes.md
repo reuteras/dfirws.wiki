@@ -2,6 +2,11 @@
 
 This changelog is for changes affecting the usage of the **dfirws** sandbox. Most updates to installed tools will not be listed here.
 
+## 2024-10-17
+
+- Add cache for Visual Studio Buildtools and make it available to install in sandbox.
+- Add [LogBoost](https://github.com/joeavanzato/LogBoost)
+
 ## 2024-10-06
 
 - Add [takajo](https://github.com/Yamato-Security/takajo)
