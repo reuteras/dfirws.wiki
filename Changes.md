@@ -2,6 +2,13 @@
 
 This changelog is for changes affecting the usage of the **dfirws** sandbox. Most updates to installed tools will not be listed here.
 
+## 2024-11-12
+
+- Add [artemis](https://github.com/puffyCid/artemis)
+- Add [godap](https://github.com/Macmod/godap)
+- Add [DetectionHistory Parser](https://github.com/jklepsercyber/defender-detectionhistory-parser)
+- Add [litecli](https://github.com/dbcli/litecli)
+
 ## 2024-10-17
 
 - Add cache for Visual Studio Buildtools and make it available to install in sandbox.

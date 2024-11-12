@@ -17,6 +17,7 @@ Look at the pages below depending on the type of file you would like to investig
 - [[Investigate PDF files]]
 - [[Investigate PE files]]
 - [[Investigate PowerShell]]
+- [[Investigate ZIP files]]
 - Examples using [[Didier Stevens tools]]
 - [[General tools]]
 
