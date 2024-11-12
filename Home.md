@@ -10,6 +10,7 @@ Start by reading [[getting started]] and continue with [[customise dfirws]]. Ins
 
 Look at the pages below depending on the type of file you would like to investigate. You can also look at the [[Jupyter notebooks]] that are available and that can help investigate some type of files.
 
+- Examples using [[Didier Stevens tools]]
 - [[Investigate Email]]
 - [[Investigate JavaScript files]]
 - [[Investigate Office files]]
@@ -18,7 +19,6 @@ Look at the pages below depending on the type of file you would like to investig
 - [[Investigate PE files]]
 - [[Investigate PowerShell]]
 - [[Investigate ZIP files]]
-- Examples using [[Didier Stevens tools]]
 - [[General tools]]
 
 Read more about [[available tools]] here. If you miss a tool, find a problem och like to change a default configuration please submit an [issue](https://github.com/reuteras/dfirws/issues) on GitHub for better control and traceability.
