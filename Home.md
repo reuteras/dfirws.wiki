@@ -4,7 +4,7 @@ The goal for [dfirws](https://github.com/reuteras/dfirws) is to have useful tool
 
 ## Getting started
 
-Start by reading [[getting started]] and continue with [[customise dfirws]]. Installation is described in the project [README.md](https://github.com/reuteras/dfirws/blob/main/README.md). To have a shared folder of the tools for use by a group of people look in [resources/contrib/sync](https://github.com/reuteras/dfirws/tree/main/resources/contrib/sync). Also look at [[changes]] to get information about updates and changes.
+Start by reading [[getting started]] and continue with [[customize dfirws]]. Installation is described in the project [README.md](https://github.com/reuteras/dfirws/blob/main/README.md). To have a shared folder of the tools for use by a group of people look in [resources/contrib/sync](https://github.com/reuteras/dfirws/tree/main/resources/contrib/sync). Also look at [[changes]] to get information about updates and changes.
 
 ## Using dfirws
 
